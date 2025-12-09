@@ -1,0 +1,48 @@
+campaign_info:
+  product_name: "Apple iBlow"
+  brand_tone: "Innovative, Premium, Simple"
+
+content_assets:
+  # ロゴ・製品名：必須。
+  identity:
+    product_name:
+      text: "Apple iBlow"
+      priority: "high"
+
+  # キャッチコピー：メインは必須。サブはサイズに応じて。
+  copywriting:
+    main_catch:
+      text: "風を、再発明する。"
+      priority: "high"
+    sub_catch:
+      text: "プロの仕上がりを、かつてない静寂の中で。"
+      priority: "mid"
+    body_text:
+      text: "髪の水分量を瞬時に解析するNeural Engine搭載。熱ダメージから解放された、究極の艶髪へ。"
+      priority: "low"
+      note: "大型バナーやスペースに余裕がある場合の説明文"
+
+  # 価格情報：表示面積に応じて有無を調整。
+  pricing:
+    price_display:
+      text: "￥68,800（税込）から"
+      priority: "mid"
+
+  # 主要機能：革新的な機能をピックアップ。優先度を分けて配置。
+  features:
+    - item:
+        text: "インテリジェントヒートコントロール"
+        priority: "mid"
+        note: "最も訴求したい機能"
+    - item:
+        text: "MagSafeアタッチメントシステム"
+        priority: "low"
+    - item:
+        text: "酸化皮膜アルミニウムのユニボディ"
+        priority: "low"
+
+  # デザイン指定（メタデータ）
+  design_guidelines:
+    font_family: "SF Pro JP, Helvetica Neue, sans-serif"
+    text_color: "#1D1D1F"
+    note: "製品の佇まいを邪魔しないよう、テキストは端的に配置する"
