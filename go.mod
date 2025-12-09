@@ -4,7 +4,10 @@ go 1.24
 
 toolchain go1.24.7
 
-require google.golang.org/genai v1.38.0
+require (
+	github.com/nfnt/resize v0.0.0-20180221191011-83c6a9932646
+	google.golang.org/genai v1.38.0
+)
 
 require (
 	cloud.google.com/go v0.116.0 // indirect
