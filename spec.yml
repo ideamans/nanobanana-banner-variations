@@ -1,48 +1,52 @@
 campaign_info:
-  product_name: "Apple iBlow"
-  brand_tone: "Innovative, Premium, Simple"
+  brand_name: "ESSENCE (エッセンス)"
+  product_name: "S1 Oven"
+  target_audience: "本質的な価値とデザインを追求する富裕層"
+  brand_tone: "Sophisticated, Minimalist, Architectural, Innovative"
 
 content_assets:
-  # ロゴ・製品名：必須。
+  # ブランド・製品ID：最優先表示
   identity:
+    brand_logo_text:
+      text: "ESSENCE"
+      priority: "high"
     product_name:
-      text: "Apple iBlow"
+      text: "S1 Oven"
       priority: "high"
 
-  # キャッチコピー：メインは必須。サブはサイズに応じて。
+  # キャッチコピー：製品の世界観を決定づける言葉
   copywriting:
     main_catch:
-      text: "風を、再発明する。"
+      text: "キッチンに、彫刻を。"
       priority: "high"
+      note: "家電を超えた存在感を表現"
     sub_catch:
-      text: "プロの仕上がりを、かつてない静寂の中で。"
+      text: "気配を消したテクノロジーが、完璧な火入れを実現する。"
       priority: "mid"
-    body_text:
-      text: "髪の水分量を瞬時に解析するNeural Engine搭載。熱ダメージから解放された、究極の艶髪へ。"
-      priority: "low"
-      note: "大型バナーやスペースに余裕がある場合の説明文"
+      note: "革新的な機能（見えないインターフェースとAI調理）を示唆"
 
-  # 価格情報：表示面積に応じて有無を調整。
+  # 価格情報：重要度を上げ、分かりやすい税込表示に変更
   pricing:
     price_display:
-      text: "￥68,800（税込）から"
-      priority: "mid"
+      text: "¥207,900（税込）"
+      priority: "high"
+      note: "本体価格¥189,000＋消費税"
 
-  # 主要機能：革新的な機能をピックアップ。優先度を分けて配置。
+  # 特徴：具体的な革新性を示す要素
   features:
     - item:
-        text: "インテリジェントヒートコントロール"
+        text: "Invisible Touch Interface（隠された操作盤）"
         priority: "mid"
-        note: "最も訴求したい機能"
     - item:
-        text: "MagSafeアタッチメントシステム"
-        priority: "low"
+        text: "AI Chef Engine搭載による自律調理"
+        priority: "mid"
     - item:
-        text: "酸化皮膜アルミニウムのユニボディ"
+        text: "継ぎ目のないモノリス一体成型ボディ"
         priority: "low"
 
   # デザイン指定（メタデータ）
   design_guidelines:
-    font_family: "SF Pro JP, Helvetica Neue, sans-serif"
-    text_color: "#1D1D1F"
-    note: "製品の佇まいを邪魔しないよう、テキストは端的に配置する"
+    font_family: "Futura, Avenir, Noto Sans JP, sans-serif"
+    text_color: "#FFFFFF"
+    background_image_tone: "Dark, Moody, Premium"
+    layout_note: "余白を贅沢に使い、美術館の展示品のように見せること。価格は明確に伝える。"
