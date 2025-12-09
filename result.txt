@@ -1,0 +1,23 @@
+==========================================
+Banner Generation Report
+==========================================
+
+Generating 160x600...
+  File: generated/banner-160x600.jpg
+  Requested: 160x600 (aspect: 0.26666666666666666)
+  AI Output: 528x2000 (aspect: 0.264, diff: -0.0026666666666666505)
+  Final:     160x600
+  File size: 23 KB
+  Tokens: prompt=1107, output=1368, total=3337
+  Duration: 29.31s
+
+Generating 300x250...
+  File: generated/banner-300x250.jpg
+  Requested: 300x250 (aspect: 1.2)
+  AI Output: 1136x944 (aspect: 1.2033898305084745, diff: 0.003389830508474523)
+  Final:     300x250
+  File size: 20 KB
+  Tokens: prompt=1107, output=1346, total=3213
+  Duration: 25.29s
+
+Generating 728x90...
