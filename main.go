@@ -19,7 +19,7 @@ import (
 	"google.golang.org/genai"
 )
 
-var model = "gemini-3-pro-image-preview"
+var model = "gemini-3-pro-image"
 
 type Stats struct {
 	RequestedSize       string  `json:"requested_size"`

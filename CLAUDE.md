@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-A Go CLI tool that generates banner ad variations using Google's Gemini AI (gemini-3-pro-image-preview model). Given a spec file, background image, and creative example, it generates banner images at specified sizes and performs resize/crop to exact dimensions.
+A Go CLI tool that generates banner ad variations using Google's Gemini AI (gemini-3-pro-image model). Given a spec file, background image, and creative example, it generates banner images at specified sizes and performs resize/crop to exact dimensions.
 
 ## Development Commands
 
